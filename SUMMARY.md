@@ -1,18 +1,39 @@
-# Summary
+# Table of contents
 
-* [Introduction](README.md)
-* [Table of Contents](table-of-contents.md)
-* [1. Creating an Account](1-creating-an-account.md)
-* [2. Logging In](2-logging-in.md)
-* [3. Setting Up Your PIN](3-setting-up-your-pin.md)
-* [4. Completing Your Profile](4-completing-your-profile.md)
-* [5. Funding Your Wallet](5-funding-your-wallet.md)
-* [6. Exploring the Markets](6-exploring-the-markets.md)
-* [7. Investing](7-investing.md)
-* [8. Managing Your Portfolio](8-managing-your-portfolio.md)
-* [9. Selling an Investment](9-selling-an-investment.md)
-* [10. Withdrawing Funds](10-withdrawing-funds.md)
-* [11. Currency Conversion](11-currency-conversion.md)
-* [12. Providing Liquidity](12-providing-liquidity.md)
-* [13. Transaction History](13-transaction-history.md)
-* [14. Account Security](14-account-security.md)
+* [Assetbase User Guide](README.md)
+
+## 🚀 Getting Started
+
+* [How to sign in to Assetbase using your Rise Account](getting-started/sign-in-rise-account.md)
+* [How to sign in to Assetbase using your Google account](getting-started/sign-in-google.md)
+* [How to Sign Up / Sign In to Assetbase using email and password](getting-started/sign-up-email-password.md)
+
+## 📥 Wallets & Deposits
+
+* [How to deposit to your USD wallet using USDT](wallets-and-deposits/deposit-usd-usdt.md)
+* [How to deposit to your USD wallet using USDC](wallets-and-deposits/deposit-usd-usdc.md)
+* [How to deposit to your USD wallet using Nigerian Naira](wallets-and-deposits/deposit-usd-nigerian-naira.md)
+* [How to deposit to your USD wallet using US Dollar](wallets-and-deposits/deposit-usd-us-dollar.md)
+* [How to deposit to your USD wallet using Ghanaian Cedis](wallets-and-deposits/deposit-usd-ghanaian-cedis.md)
+* [How to deposit to your USD wallet using Ugandan Shillings](wallets-and-deposits/deposit-usd-ugandan-shillings.md)
+* [How to deposit to your USD wallet using Kenyan Shillings](wallets-and-deposits/deposit-usd-kenyan-shillings.md)
+* [How to deposit to your NGN wallet using Nigerian Naira](wallets-and-deposits/deposit-ngn-nigerian-naira.md)
+* [How to deposit to your NGN wallet using cNGN](wallets-and-deposits/deposit-ngn-cngn.md)
+
+## 📤 Withdrawals
+
+* [How to withdraw to your Rise Account](withdrawals/withdraw-rise-account.md)
+* [How to withdraw to your Bank Account](withdrawals/withdraw-bank-account.md)
+* [How to withdraw to your Crypto Wallet](withdrawals/withdraw-crypto-wallet.md)
+
+## 📈 Trading & Conversions
+
+* [How to convert from USD wallet to NGN wallet](trading-and-conversions/convert-usd-to-ngn.md)
+* [How to convert from NGN wallet to USD wallet](trading-and-conversions/convert-ngn-to-usd.md)
+* [How to buy an asset in the Primary Market (Launchpad)](trading-and-conversions/buy-primary-market-launchpad.md)
+* [How to buy / sell an asset in the Secondary Market (Trading)](trading-and-conversions/buy-sell-secondary-market.md)
+* [What does "Estimated Amount" mean on the Trading page?](trading-and-conversions/estimated-amount.md)
+
+## 💧 Liquidity
+
+* [How to add liquidity to an asset](liquidity/add-liquidity.md)
